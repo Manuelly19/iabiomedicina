@@ -1,0 +1,63 @@
+const perguntas = [
+
+    {
+        pergunta: "Quando você pensa no seu corpo, o que mais gostaria de valorizar?",
+        a: "Minha aparência e meu estilo ✨",
+        b: "Minha saúde e meu bem-estar 💙"
+    },
+
+    {
+        pergunta: "Qual estilo de roupa combina mais com você?",
+        a: "Roupas confortáveis e leves ☁️",
+        b: "Roupas modernas e marcantes 💫"
+    },
+
+    {
+        pergunta: "Como você gosta de se expressar através da aparência?",
+        a: "De forma delicada e discreta 🌸",
+        b: "De forma criativa e ousada 🎨"
+    },
+
+    {
+        pergunta: "O que faz você se sentir mais confortável com seu corpo?",
+        a: "Usar roupas que combinam comigo 👕",
+        b: "Cuidar de mim e da minha saúde 🌱"
+    },
+
+    {
+        pergunta: "Qual característica você mais gostaria de destacar no seu visual?",
+        a: "Meu rosto e meu cabelo 💇",
+        b: "Meu jeito de me vestir 👗"
+    },
+
+    {
+        pergunta: "Para você, o que significa ter um corpo saudável?",
+        a: "Sentir-me bem e ter energia ⚡",
+        b: "Cuidar do corpo com equilíbrio 🩵"
+    },
+
+    {
+        pergunta: "Quando escolhe uma roupa, o que é mais importante?",
+        a: "Sentir-me confortável 😊",
+        b: "Expressar minha personalidade 🌟"
+    },
+
+    {
+        pergunta: "Como você gostaria de se sentir ao olhar no espelho?",
+        a: "Confiante e feliz comigo mesmo(a) 💙",
+        b: "Livre para ser quem eu sou 🦋"
+    },
+
+    {
+        pergunta: "Qual atitude ajuda mais na autoestima?",
+        a: "Aprender a gostar e respeitar meu corpo 🌷",
+        b: "Não me comparar com outras pessoas ☁️"
+    },
+
+    {
+        pergunta: "No futuro, como você gostaria de enxergar seu corpo?",
+        a: "Com mais carinho e confiança 💙",
+        b: "Como uma parte importante de quem eu sou ✨"
+    }
+
+];
